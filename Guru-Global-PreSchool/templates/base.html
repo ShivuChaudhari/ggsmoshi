@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" style="margin: 0; padding: 0;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guru Global Pre School | Moshi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body style="margin: 0; padding: 0; background-color: #ffffff;">
+
+    <!-- Header Navigation - Pins to the top while scrolling -->
+    <header style="background-color: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.08); padding: 15px 0; margin: 0; width: 100%; position: sticky; top: 0; z-index: 10000;">
+        <div style="max-width: 1400px; margin: 0 auto; padding: 0 25px; display: flex; justify-content: space-between; align-items: center; box-sizing: border-box;">
+            
+            <!-- Logo Area - Maximized Size Layout -->
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Guru Global Logo" style="height: 140px; width: auto; display: block;">
+                <div style="font-family: sans-serif;">
+                    <strong style="font-size: 2.2rem; display: block; color: #111; line-height: 1.1; font-weight: 800;">Guru Global</strong>
+                    <span style="font-size: 1.3rem; color: #555; font-weight: 600; letter-spacing: 0.5px;">Pre School</span>
+                </div>
+            </div>
+            
+            <!-- Navigation Links -->
+            <nav>
+                <ul style="display: flex; list-style: none; gap: 30px; margin: 0; padding: 0; font-family: sans-serif;">
+                    <li><a href="{{ url_for('home') }}" style="text-decoration: none; color: #333; font-weight: 700; font-size: 1.15rem;">Home</a></li>
+                    <li><a href="{{ url_for('about') }}" style="text-decoration: none; color: #333; font-weight: 700; font-size: 1.15rem;">About</a></li>
+                    <li><a href="{{ url_for('admissions') }}" style="text-decoration: none; color: #333; font-weight: 700; font-size: 1.15rem;">Admissions</a></li>
+                    <li><a href="{{ url_for('gallery') }}" style="text-decoration: none; color: #333; font-weight: 700; font-size: 1.15rem;">Gallery</a></li>
+                    <li><a href="{{ url_for('events') }}" style="text-decoration: none; color: #333; font-weight: 700; font-size: 1.15rem;">Events</a></li>
+                    <li><a href="{{ url_for('contact') }}" style="text-decoration: none; color: #333; font-weight: 700; font-size: 1.15rem;">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Admission Button -->
+            <a href="{{ url_for('admissions') }}" style="background: #ff2a6d; color: #fff; padding: 16px 32px; border-radius: 30px; text-decoration: none; font-family: sans-serif; font-weight: 800; font-size: 1.15rem; box-shadow: 0 4px 15px rgba(255,42,109,0.25);">
+                Admission Open
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main style="margin: 0; padding: 0;">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <!-- Floating WhatsApp Button -->
+    <div style="position: fixed; bottom: 25px; right: 25px; z-index: 9999;">
+        <a href="https://wa.me/YOUR_NUMBER" target="_blank" style="display: block;">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" style="width: 55px; height: 55px; display: block; filter: drop-shadow(0 4px 8px rgba(0,0,0,0.15));">
+        </a>
+    </div>
+
+</body>
+</html>

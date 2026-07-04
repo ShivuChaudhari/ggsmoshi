@@ -1,0 +1,260 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #333; background-color: #ffffff; margin: 0; padding: 0;">
+
+    <!-- 1. HERO SLIDER BANNER SECTION -->
+    <div style="background: linear-gradient(135deg, #2b7cb6 0%, #175481 100%); padding: 100px 20px; text-align: center; color: white; position: relative; box-sizing: border-box;">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px;">
+            <h1 style="font-size: 3.8rem; font-weight: 800; margin-bottom: 15px; color: #ffffff; letter-spacing: -0.5px;">Welcome to <span style="color: #ffcc00;">Guru Global School</span></h1>
+            <p style="font-size: 1.5rem; font-weight: 400; opacity: 0.95; margin-bottom: 20px; max-width: 800px; margin-left: auto; margin-right: auto; letter-spacing: 0.5px;">
+                Learning • Playing • Growing Together
+            </p>
+            <p style="font-size: 1.3rem; font-style: italic; opacity: 0.9; margin-bottom: 40px; font-weight: 600; color: #ffcc00;">
+                "WE Care, We Create."
+            </p>
+            
+            <div style="display: flex; gap: 20px; justify-content: center; align-items: center; flex-wrap: wrap;">
+                <a href="{{ url_for('admissions') }}" style="background-color: #ff2a6d; color: white; padding: 14px 35px; border-radius: 30px; font-weight: 600; font-size: 1.1rem; text-decoration: none; box-shadow: 0 4px 15px rgba(255,42,109,0.3);">
+                    Admissions Open 2026–27
+                </a>
+                <a href="{{ url_for('about') }}" style="background-color: white; color: #333; padding: 14px 35px; border-radius: 30px; font-weight: 600; font-size: 1.1rem; text-decoration: none; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                    Learn More
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. SCOPE AND COVERAGE OF THE PROGRAMME -->
+    <div style="max-width: 1200px; margin: 80px auto; padding: 0 25px; box-sizing: border-box;">
+        <div style="text-align: center; margin-bottom: 50px;">
+            <h2 style="font-size: 2.8rem; color: #222; font-weight: 700; letter-spacing: -0.5px;">Scope & Coverage of the Programme</h2>
+            <p style="color: #666; font-size: 1.1rem;">Age-appropriate structured development tracks</p>
+        </div>
+        
+        <div style="display: flex; gap: 25px; justify-content: center; flex-wrap: wrap;">
+            <!-- Play Group -->
+            <div style="flex: 1; min-width: 250px; max-width: 280px; background: #fff; padding: 35px 25px; border-radius: 20px; box-shadow: 0 8px 25px rgba(0,0,0,0.04); text-align: center; border: 1px solid #f0f0f0;">
+                <div style="font-size: 3rem; margin-bottom: 15px;">🧸</div>
+                <h3 style="font-size: 1.4rem; font-weight: 700; color: #1a5f9b; margin-bottom: 10px;">Play Group</h3>
+                <p style="font-weight: 600; color: #ff2a6d; margin-bottom: 10px;">Age: 2–3 Years</p>
+                <p style="font-size: 0.95rem; color: #666; line-height: 1.5; margin: 0;">Fostering basic communication, sensory motor development, and creative play models.</p>
+            </div>
+            <!-- Nursery -->
+            <div style="flex: 1; min-width: 250px; max-width: 280px; background: #fff; padding: 35px 25px; border-radius: 20px; box-shadow: 0 8px 25px rgba(0,0,0,0.04); text-align: center; border: 1px solid #f0f0f0;">
+                <div style="font-size: 3rem; margin-bottom: 15px;">🎨</div>
+                <h3 style="font-size: 1.4rem; font-weight: 700; color: #1a5f9b; margin-bottom: 10px;">Nursery</h3>
+                <p style="font-weight: 600; color: #ff2a6d; margin-bottom: 10px;">Age: 3–4 Years</p>
+                <p style="font-size: 0.95rem; color: #666; line-height: 1.5; margin: 0;">Introducing basic font pre-writing, structured alphabets, cognitive mathematical relations, and expressions.</p>
+            </div>
+            <!-- Junior K.G. -->
+            <div style="flex: 1; min-width: 250px; max-width: 280px; background: #fff; padding: 35px 25px; border-radius: 20px; box-shadow: 0 8px 25px rgba(0,0,0,0.04); text-align: center; border: 1px solid #f0f0f0;">
+                <div style="font-size: 3rem; margin-bottom: 15px;">✏️</div>
+                <h3 style="font-size: 1.4rem; font-weight: 700; color: #1a5f9b; margin-bottom: 10px;">Junior K.G.</h3>
+                <p style="font-weight: 600; color: #ff2a6d; margin-bottom: 10px;">Age: 4–5 Years</p>
+                <p style="font-size: 0.95rem; color: #666; line-height: 1.5; margin: 0;">Advanced phonics learning worksheets, complex reading metrics, language formulation, and basic arithmetic.</p>
+            </div>
+            <!-- Senior K.G. -->
+            <div style="flex: 1; min-width: 250px; max-width: 280px; background: #fff; padding: 35px 25px; border-radius: 20px; box-shadow: 0 8px 25px rgba(0,0,0,0.04); text-align: center; border: 1px solid #f0f0f0;">
+                <div style="font-size: 3rem; margin-bottom: 15px;">🚀</div>
+                <h3 style="font-size: 1.4rem; font-weight: 700; color: #1a5f9b; margin-bottom: 10px;">Senior K.G.</h3>
+                <p style="font-weight: 600; color: #ff2a6d; margin-bottom: 10px;">Age: 5–6 Years</p>
+                <p style="font-size: 0.95rem; color: #666; line-height: 1.5; margin: 0;">Complete elementary school standard synchronization, self-guided reasoning frameworks, and public communication skills.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. SMART CLASSROOM & ACADEMIC KIT INNOVATION -->
+    <div style="background-color: #f7fafd; padding: 80px 20px; box-sizing: border-box;">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 25px;">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <h2 style="font-size: 2.8rem; color: #111; font-weight: 700;">Smart Classroom & Academic System</h2>
+                <p style="color: #666; font-size: 1.1rem;">Our technologically enhanced ecosystem for continuous child evaluation</p>
+            </div>
+
+            <div style="display: flex; gap: 40px; flex-wrap: wrap; justify-content: center;">
+                <!-- E-Lectures Features -->
+                <div style="flex: 1; min-width: 320px; background: #ffffff; padding: 40px; border-radius: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.03);">
+                    <h3 style="font-size: 1.6rem; color: #175481; font-weight: 700; margin-bottom: 25px; border-left: 4px solid #ff2a6d; padding-left: 15px;">Customized E-Lectures</h3>
+                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 15px;">
+                        <li style="font-size: 1.05rem; display: flex; align-items: center; gap: 10px;">💻 Comprehensive E-Book setups mapping onto text segments.</li>
+                        <li style="font-size: 1.05rem; display: flex; align-items: center; gap: 10px;">💾 Direct hard disk installation framework of every scheduled lecture.</li>
+                        <li style="font-size: 1.05rem; display: flex; align-items: center; gap: 10px;">⏱️ Every E-lecture is calibrated strictly against hourly tracking matrices.</li>
+                        <li style="font-size: 1.05rem; display: flex; align-items: center; gap: 10px;">🎓 Structured operational layers focusing on extensive teacher capability training.</li>
+                    </ul>
+                </div>
+
+                <!-- Academic Kit Matrix -->
+                <div style="flex: 1; min-width: 320px; background: #ffffff; padding: 40px; border-radius: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.03);">
+                    <h3 style="font-size: 1.6rem; color: #175481; font-weight: 700; margin-bottom: 25px; border-left: 4px solid #ff9800; padding-left: 15px;">My Academic Kit System</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+                        <div style="background: #eef5fc; padding: 15px; border-radius: 12px; font-weight: 600; color: #175481;">🗓️ Class Planner<br><span style="font-size: 0.85rem; font-weight: 400; color:#555;">Annual • Month • Day • Lecture wise</span></div>
+                        <div style="background: #fdf2f4; padding: 15px; border-radius: 12px; font-weight: 600; color: #ff2a6d;">📚 Workbooks & Homework<br><span style="font-size: 0.85rem; font-weight: 400; color:#555;">Subject & Lecture Based Blocks</span></div>
+                        <div style="background: #eefcf0; padding: 15px; border-radius: 12px; font-weight: 600; color: #4caf50;">📝 Regular Assessment<br><span style="font-size: 0.85rem; font-weight: 400; color:#555;">Semester & Subject tracking parameters</span></div>
+                        <div style="background: #fff9ee; padding: 15px; border-radius: 12px; font-weight: 600; color: #ff9800;">📱 School ERP Portal<br><span style="font-size: 0.85rem; font-weight: 400; color:#555;">App reporting & Instant Parents Feedback channels</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. KEY DIFFERENTIATORS & FACILITIES -->
+    <div style="max-width: 1200px; margin: 80px auto; padding: 0 25px; box-sizing: border-box;">
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h2 style="font-size: 2.8rem; color: #222; font-weight: 700; letter-spacing: -0.5px;">Key Differentiators & Campus Facilities</h2>
+            <p style="color: #666; font-size: 1.1rem;">Why Guru Global is built to serve as your child's secure secondary home</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+            <!-- Key Differentiators Block -->
+            <div style="background: #ffffff; border: 1px solid #eee; padding: 35px; border-radius: 20px;">
+                <h3 style="font-size: 1.5rem; color: #111; margin-bottom: 20px; font-weight: 700;">Our Educational Advantages</h3>
+                <ul style="padding-left: 20px; margin: 0; line-height: 1.8; color: #555; font-size: 1.05rem;">
+                    <li>👩‍🏫 Highly Qualified & Extensively Trained Teachers</li>
+                    <li>👥 Personalized Care in Small Operational Groups</li>
+                    <li>📊 Child-to-Teacher Ratio Fixed at <strong>1:18</strong></li>
+                    <li>🔬 Scientifically Designed Integrated Curriculum Blueprint</li>
+                    <li>🤝 Parenting Professional Workshops & Counseling Help</li>
+                    <li>🏥 Professional Doctor-on-Call Campus Logistics</li>
+                </ul>
+            </div>
+
+            <!-- Campus Facilities Block -->
+            <div style="background: #ffffff; border: 1px solid #eee; padding: 35px; border-radius: 20px;">
+                <h3 style="font-size: 1.5rem; color: #111; margin-bottom: 20px; font-weight: 700;">Infrastructure Amenities</h3>
+                <ul style="padding-left: 20px; margin: 0; line-height: 1.8; color: #555; font-size: 1.05rem;">
+                    <li>☀️ Spacious, Bright & Well-Ventilated Learning Spaces</li>
+                    <li>🧸 Premium World-Class Non-Toxic Toys & Lab Equipment</li>
+                    <li>🏖️ Integrated Sand Pit & Splash Pool Water Activity Platforms</li>
+                    <li>🎭 Creative Puppet Theatre Hubs for Self-Expression</li>
+                    <li>🧠 Specialized Guru Global Brain Gym Frameworks</li>
+                    <li>🚌 Secure Safe Transport System Fitted with Real-Time Smart Alerts</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. COMPREHENSIVE LEARNING TRACKS (ABACUS & VEDIC MATHS) -->
+    <div style="background-color: #0f2d4a; color: white; padding: 80px 20px; box-sizing: border-box; text-align: center;">
+        <div style="max-width: 900px; margin: 0 auto;">
+            <h2 style="font-size: 2.6rem; font-weight: 700; color: #ffcc00; margin-bottom: 20px;">Extended Capability Programs</h2>
+            <p style="font-size: 1.25rem; opacity: 0.9; line-height: 1.6; margin-bottom: 40px;">
+                We challenge young brains to expand beyond conventional milestones, nurturing them to <strong>Reflect • Solve • Create • Grow • Think</strong> with absolute precision.
+            </p>
+            <div style="display: flex; gap: 30px; justify-content: center; flex-wrap: wrap;">
+                <div style="background: rgba(255,255,255,0.08); padding: 25px 40px; border-radius: 15px; border: 1px solid rgba(255,255,255,0.15); min-width: 250px;">
+                    <div style="font-size: 2.5rem; margin-bottom: 10px;">🧮</div>
+                    <h3 style="font-size: 1.4rem; font-weight: 700; margin: 0 0 5px 0; color: #fff;">Abacus Classes</h3>
+                    <p style="margin: 0; font-size: 0.95rem; color: #bbdefb;">Amplifies raw cognitive computing capabilities and processing agility.</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.08); padding: 25px 40px; border-radius: 15px; border: 1px solid rgba(255,255,255,0.15); min-width: 250px;">
+                    <div style="font-size: 2.5rem; margin-bottom: 10px;">📐</div>
+                    <h3 style="font-size: 1.4rem; font-weight: 700; margin: 0 0 5px 0; color: #fff;">Vedic Maths Classes</h3>
+                    <p style="margin: 0; font-size: 0.95rem; color: #bbdefb;">Advanced high-speed mathematical analysis frameworks.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. EVENTS, CELEBRATIONS & TRADITIONS -->
+    <div style="max-width: 1200px; margin: 80px auto; padding: 0 25px; box-sizing: border-box;">
+        <div style="text-align: center; margin-bottom: 50px;">
+            <h2 style="font-size: 2.8rem; color: #222; font-weight: 700;">Events & Festive Celebrations</h2>
+            <p style="color: #666; font-size: 1.1rem;">Nurturing community bonds and high emotional quotients outside text learning parameters</p>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: center;">
+            <span style="background: #e3f2fd; color: #0d47a1; padding: 10px 20px; border-radius: 30px; font-weight: 600; font-size: 1rem;">✨ Annual Day & Graduation Ceremony</span>
+            <span style="background: #fce4ec; color: #880e4f; padding: 10px 20px; border-radius: 30px; font-weight: 600; font-size: 1rem;">🏆 Annual Sports Meet</span>
+            <span style="background: #e8f5e9; color: #1b5e20; padding: 10px 20px; border-radius: 30px; font-weight: 600; font-size: 1rem;">🦁 Children’s Day & Jungle Safari Day</span>
+            <span style="background: #fff3e0; color: #e65100; padding: 10px 20px; border-radius: 30px; font-weight: 600; font-size: 1rem;">👨‍👩‍👧 Fathers, Mothers, & Grandparents Day</span>
+            <span style="background: #f3e5f5; color: #4a148c; padding: 10px 20px; border-radius: 30px; font-weight: 600; font-size: 1rem;">🎵 Interactive Music Sessions with Parents</span>
+            <span style="background: #e0f2f1; color: #004d40; padding: 10px 20px; border-radius: 30px; font-weight: 600; font-size: 1rem;">🏮 Cross-Cultural Festivals (Diwali, X’Mas, Dussehra)</span>
+            <span style="background: #fffde7; color: #f57f17; padding: 10px 20px; border-radius: 30px; font-weight: 600; font-size: 1rem;">🚌 Adventurous Field Trips & Nature Excursions</span>
+        </div>
+    </div>
+
+    <!-- 7. NATIONAL RECOGNITIONS & AWARDS CONTEXT -->
+    <div style="background-color: #f9fbfd; padding: 80px 20px; border-top: 1px solid #eee; box-sizing: border-box;">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 25px;">
+            <div style="text-align: center; margin-bottom: 50px;">
+                <h2 style="font-size: 2.8rem; color: #222; font-weight: 700; letter-spacing: -0.5px;">National Awards & Recognitions</h2>
+                <p style="color: #666; font-size: 1.1rem;">A testament to our rigorous commitment towards early education standards</p>
+            </div>
+
+            <div style="display: flex; gap: 30px; flex-wrap: wrap; justify-content: center;">
+                <!-- Award 1 -->
+                <div style="flex: 1; min-width: 340px; max-width: 500px; background: #ffffff; padding: 35px; border-radius: 20px; box-shadow: 0 10px 35px rgba(0,0,0,0.05); display: flex; flex-direction: column; justify-content: space-between;">
+                    <p style="font-size: 1.1rem; line-height: 1.6; color: #444; font-style: italic;">
+                        "Proudly honored to accept the elite national recognition for **'INDIA’S MOST ADMIRED PRESCHOOL & ABACUS BRAND'** awarded directly by critically acclaimed Bollywood Actress **Dia Mirza** at the prestigious India Achievers Award summit."
+                    </p>
+                    <div style="margin-top: 20px; border-top: 2px solid #ff2a6d; padding-top: 15px;">
+                        <strong style="color: #111; font-size: 1.05rem; display: block;">National India Achievers Award</strong>
+                        <span style="color: #666; font-size: 0.9rem;">Category: Elite Institutional Milestone</span>
+                    </div>
+                </div>
+
+                <!-- Award 2 -->
+                <div style="flex: 1; min-width: 340px; max-width: 500px; background: #ffffff; padding: 35px; border-radius: 20px; box-shadow: 0 10px 35px rgba(0,0,0,0.05); display: flex; flex-direction: column; justify-content: space-between;">
+                    <p style="font-size: 1.1rem; line-height: 1.6; color: #444; font-style: italic;">
+                        "Guru Global School stands proud as the official winner of the **'MOST TRUSTED PRESCHOOL & ABACUS CHAIN BRAND IN INDIA'** presented at the Maha Business Awards congregation by prominent Bollywood Star **Amruta Khanvilkar**."
+                    </p>
+                    <div style="margin-top: 20px; border-top: 2px solid #ffcc00; padding-top: 15px;">
+                        <strong style="color: #111; font-size: 1.05rem; display: block;">Maha Business Award</strong>
+                        <span style="color: #666; font-size: 0.9rem;">Recipient: Managing Director Mr. Mahendra Giri</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 8. UPGRADED PREMIUM FOOTER DESIGN -->
+    <footer style="background-color: #0f2d4a; color: #ffffff; padding: 70px 20px 30px 20px; font-family: sans-serif;">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; padding: 0 20px; box-sizing: border-box;">
+            
+            <!-- Left Brand Info Column -->
+            <div style="flex: 2; min-width: 300px;">
+                <h3 style="font-size: 2rem; font-weight: 800; color: #ffcc00; margin: 0 0 15px 0;">Guru Global School</h3>
+                <p style="font-size: 1.05rem; color: #d0e1fd; line-height: 1.6; margin: 0; max-width: 450px;">
+                    Sector No.130, New Moshi Alandi Road, Opp. Classico Hotel, Moshi, Pune - 412105
+                </p>
+            </div>
+
+            <!-- Links Column -->
+            <div style="flex: 1; min-width: 160px;">
+                <h4 style="font-size: 1.25rem; font-weight: 700; color: #ffffff; margin: 0 0 20px 0; border-bottom: 2px solid #ff2a6d; display: inline-block; padding-bottom: 5px;">Quick Links</h4>
+                <ul style="list-style: none; padding: 0; margin: 0; line-height: 2.2;">
+                    <li><a href="{{ url_for('home') }}" style="color: #bbdefb; font-weight: 600; text-decoration: none; font-size: 1.05rem;">Home</a></li>
+                    <li><a href="{{ url_for('about') }}" style="color: #bbdefb; font-weight: 600; text-decoration: none; font-size: 1.05rem;">About</a></li>
+                    <li><a href="{{ url_for('gallery') }}" style="color: #bbdefb; font-weight: 600; text-decoration: none; font-size: 1.05rem;">Gallery</a></li>
+                    <li><a href="{{ url_for('careers') }}" style="color: #ffcc00; font-weight: 700; text-decoration: none; font-size: 1.05rem;">Careers (Join Us)</a></li>
+                    <li><a href="{{ url_for('contact') }}" style="color: #bbdefb; font-weight: 600; text-decoration: none; font-size: 1.05rem;">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Aligned Contact Column -->
+            <div style="flex: 1; min-width: 250px;">
+                <h4 style="font-size: 1.25rem; font-weight: 700; color: #ffffff; margin: 0 0 20px 0; border-bottom: 2px solid #ff2a6d; display: inline-block; padding-bottom: 5px;">Contact</h4>
+                <div style="display: flex; flex-direction: column; gap: 15px; margin-top: 5px;">
+                    <a href="tel:8007216123" style="color: #ffffff; text-decoration: none; font-size: 1.05rem; display: block; line-height: 1.5;">
+                        📞 8007216123
+                    </a>
+                    <a href="tel:9623823687" style="color: #ffffff; text-decoration: none; font-size: 1.05rem; display: block; line-height: 1.5;">
+                        📞 9623823687
+                    </a>
+                    <a href="mailto:guruglobalpreschoolmoshi@gmail.com" style="color: #ffffff; text-decoration: none; font-size: 1.05rem; display: block; line-height: 1.5; word-break: break-all;">
+                        ✉️ guruglobalpreschoolmoshi@gmail.com
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Copyright Row -->
+        <div style="max-width: 1200px; margin: 50px auto 0 auto; padding: 25px 20px 0 20px; border-top: 1px solid rgba(255,255,255,0.1); text-align: center; font-size: 0.95rem; color: #a0c2e7;">
+            <span>&copy; 2026 Guru Global School | All Rights Reserved</span>
+        </div>
+    </footer>
+
+</div>
+{% endblock %}
